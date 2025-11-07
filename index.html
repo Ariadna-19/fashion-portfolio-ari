@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ari Trejo Fashion Studio</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg fixed-top navbar-light">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Ari Trejo Studio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="about.html">Sobre mí</a></li>
+          <li class="nav-item"><a class="nav-link" href="projects.html">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link btn-contact" href="contact.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero d-flex align-items-center">
+    <div class="overlay"></div>
+    <div class="container hero-content text-center text-white">
+      <h1 class="display-4">Moda femenina. Elegancia contemporánea.</h1>
+      <p class="lead mt-3">Diseños y editoriales que cuentan historias. Portafolio profesional y servicios creativos.</p>
+      <div class="mt-4">
+        <a class="btn btn-gold me-2" href="projects.html">Ver colecciones</a>
+        <a class="btn btn-outline-light" href="about.html">Sobre mí</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="container features py-5">
+    <div class="row g-4 align-items-center">
+      <div class="col-lg-6">
+        <h2 class="fw-bold">Editorial, streetwear y diseño a medida</h2>
+        <p class="text-muted">Combino fotografía editorial y confección para crear propuestas con identidad y estilo. Trabajo en colecciones, asesoría de imagen y proyectos de branding para marcas pequeñas.</p>
+        <div class="mt-3">
+          <a class="me-2 link-plain" href="projects.html">Proyectos destacados</a>
+          <a class="link-plain" href="services.html">Servicios</a>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="row g-3">
+          <div class="col-md-6">
+            <img src="img/look1.jpg" alt="Look 1" class="img-fluid rounded shadow-sm reveal">
+          </div>
+          <div class="col-md-6">
+            <img src="img/look2.jpg" alt="Look 2" class="img-fluid rounded shadow-sm reveal">
+          </div>
+          <div class="col-md-12 mt-3">
+            <img src="img/look3.jpg" alt="Look 3" class="img-fluid rounded shadow-sm reveal">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta bg-soft py-5">
+    <div class="container text-center">
+      <h3 class="mb-3">Recibe novedades y editoriales</h3>
+      <form class="row justify-content-center g-2" id="newsletterForm">
+        <div class="col-md-5">
+          <input type="email" class="form-control" id="newsletterEmail" placeholder="Tu correo" required>
+        </div>
+        <div class="col-md-2">
+          <button class="btn btn-gold w-100" type="submit">Suscribirme</button>
+        </div>
+      </form>
+      <p class="small text-muted mt-2">Sin spam. Solo novedades y trabajos exclusivos.</p>
+    </div>
+  </section>
+
+  <footer class="footer py-4">
+    <div class="container d-flex justify-content-between align-items-center">
+      <p class="mb-0 small">&copy; 2025 Ari Trejo Studio</p>
+      <div>
+        <a class="me-3 social" href="#"><i class="bi bi-instagram"></i></a>
+        <a class="me-3 social" href="#"><i class="bi bi-facebook"></i></a>
+        <a class="social" href="#"><i class="bi bi-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

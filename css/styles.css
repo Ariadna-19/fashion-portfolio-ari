@@ -1,0 +1,122 @@
+/* ------------------------
+   Ari Trejo Fashion Studio
+   Palette: rosa empolvado, dorado, beige
+   ------------------------ */
+
+:root{
+  --rosa: #f9e5ec;
+  --dorado: #d4af37;
+  --beige: #fffaf5;
+  --blanco: #ffffff;
+  --text: #1a1a1a;
+  --muted: #6c757d;
+  --radius: 10px;
+  --transition: 0.35s;
+  --font-title: "Playfair Display", serif;
+  --font-body: "Poppins", sans-serif;
+}
+
+/* Global */
+*{box-sizing:border-box}
+body{
+  font-family:var(--font-body);
+  color:var(--text);
+  background:var(--beige);
+  margin:0;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* NAVBAR */
+.navbar{
+  background:var(--blanco);
+  padding:1rem 0;
+  box-shadow:0 6px 18px rgba(20,20,20,0.06);
+}
+.navbar .navbar-brand{
+  font-family:var(--font-title);
+  font-weight:600;
+  letter-spacing:1px;
+  color:var(--text);
+}
+.navbar .nav-link{
+  color:var(--text) !important;
+  margin-left:1rem;
+  transition:color var(--transition);
+}
+.navbar .nav-link:hover{ color:var(--dorado) !important; }
+.btn-contact{
+  border:1px solid var(--dorado);
+  color:var(--dorado) !important;
+  padding:0.3rem 0.9rem;
+  border-radius:30px;
+}
+
+/* HERO */
+.hero{
+  position:relative;
+  height:88vh;
+  background:linear-gradient(180deg, rgba(249,229,236,0.08), rgba(249,229,236,0.08)), url('../img/hero-fashion.jpg') center/cover no-repeat;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
+.overlay{ position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,0.20), rgba(0,0,0,0.12)); }
+.hero-content{ position:relative; z-index:2; color:var(--blanco); padding:2rem; }
+.hero .display-4{
+  font-family:var(--font-title);
+  font-size:2.6rem;
+  letter-spacing:1px;
+  color:var(--blanco);
+  text-shadow:0 6px 24px rgba(0,0,0,0.45);
+  margin-bottom:0.6rem;
+}
+.lead{ color:rgba(255,255,255,0.95); font-weight:300; }
+
+/* Buttons */
+.btn-gold{
+  background:var(--dorado);
+  color:var(--text);
+  border:none;
+  padding:0.6rem 1.1rem;
+  border-radius:6px;
+  box-shadow:0 6px 18px rgba(212,175,55,0.12);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+.btn-gold:hover{
+  transform: translateY(-4px);
+  box-shadow:0 14px 40px rgba(212,175,55,0.15);
+}
+.btn-outline-light{
+  border:1px solid rgba(255,255,255,0.9);
+  color:rgba(255,255,255,0.95);
+  background:transparent;
+}
+
+/* FEATURES */
+.features h2{ font-family:var(--font-title); font-size:1.6rem; }
+.features p{ color:var(--muted); }
+
+/* cards & images */
+.img-fluid{ width:100%; height:auto; display:block; border-radius:var(--radius); object-fit:cover; }
+.shadow-sm{ box-shadow:0 6px 24px rgba(20,20,20,0.06); }
+
+/* CTA section */
+.cta.bg-soft{ background:linear-gradient(180deg, rgba(249,229,236,0.25), rgba(255,250,245,0.25)); }
+
+/* Footer */
+.footer{ background:var(--blanco); border-top:1px solid rgba(20,20,20,0.03); }
+
+/* link plain */
+.link-plain{ color:var(--text); text-decoration:underline; text-underline-offset:6px; }
+
+/* reveal animation */
+.reveal{ opacity:0; transform: translateY(12px); transition: opacity 0.6s ease, transform 0.6s ease; }
+.reveal.show{ opacity:1; transform: translateY(0); }
+
+/* Responsive adjustments */
+@media (max-width: 768px){
+  .hero .display-4{ font-size:1.8rem; }
+  .navbar .nav-link{ font-size:0.95rem; }
+}
